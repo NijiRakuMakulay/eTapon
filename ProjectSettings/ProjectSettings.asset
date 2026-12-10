@@ -12,16 +12,16 @@ PlayerSettings:
   targetDevice: 2
   useOnDemandResources: 0
   accelerometerFrequency: 60
-  companyName: DefaultCompany
+  companyName: LOUMINESCENCE
   productName: eTapon
   defaultCursor: {fileID: 0}
   cursorHotspot: {x: 0, y: 0}
-  m_SplashScreenBackgroundColor: {r: 0.13725491, g: 0.12156863, b: 0.1254902, a: 1}
+  m_SplashScreenBackgroundColor: {r: 0.8, g: 0.8, b: 0.8, a: 1}
   m_ShowUnitySplashScreen: 1
-  m_ShowUnitySplashLogo: 1
+  m_ShowUnitySplashLogo: 0
   m_SplashScreenOverlayOpacity: 1
   m_SplashScreenAnimation: 1
-  m_SplashScreenLogoStyle: 1
+  m_SplashScreenLogoStyle: 0
   m_SplashScreenDrawMode: 0
   m_SplashScreenBackgroundAnimationZoom: 1
   m_SplashScreenLogoAnimationZoom: 1
@@ -39,7 +39,9 @@ PlayerSettings:
     y: 0
     width: 1
     height: 1
-  m_SplashScreenLogos: []
+  m_SplashScreenLogos:
+  - logo: {fileID: 21300000, guid: b520109f3e40dfe4ab40e2608cd28894, type: 3}
+    duration: 2
   m_VirtualRealitySplashScreen: {fileID: 0}
   defaultScreenWidth: 1024
   defaultScreenHeight: 768
@@ -301,7 +303,14 @@ PlayerSettings:
   AndroidAppBundleSizeToValidate: 150
   AndroidReportGooglePlayAppDependencies: 1
   androidSymbolsSizeThreshold: 800
-  m_BuildTargetIcons: []
+  m_BuildTargetIcons:
+  - m_BuildTarget: 
+    m_Icons:
+    - serializedVersion: 2
+      m_Icon: {fileID: 2800000, guid: a8c972534129a3841ba786263dfada5f, type: 3}
+      m_Width: 128
+      m_Height: 128
+      m_Kind: 0
   m_BuildTargetPlatformIcons:
   - m_BuildTarget: iPhone
     m_Icons:
@@ -796,7 +805,25 @@ PlayerSettings:
   webWasm2023: 1
   webEnableSubmoduleStrippingCompatibility: 0
   webProgressiveAssetLoading: 0
-  scriptingDefineSymbols: {}
+  scriptingDefineSymbols:
+    Android: QUANTUM_LOGLEVEL_INFO
+    EmbeddedLinux: QUANTUM_LOGLEVEL_INFO
+    GameCoreScarlett: QUANTUM_LOGLEVEL_INFO
+    GameCoreXboxOne: QUANTUM_LOGLEVEL_INFO
+    Kepler: QUANTUM_LOGLEVEL_INFO
+    LinuxHeadlessSimulation: QUANTUM_LOGLEVEL_INFO
+    Nintendo Switch: QUANTUM_LOGLEVEL_INFO
+    Nintendo Switch 2: QUANTUM_LOGLEVEL_INFO
+    PS4: QUANTUM_LOGLEVEL_INFO
+    PS5: QUANTUM_LOGLEVEL_INFO
+    QNX: QUANTUM_LOGLEVEL_INFO
+    Standalone: PHOTON_REALTIME_5_OR_NEWER;QUANTUM_LOGLEVEL_INFO
+    VisionOS: QUANTUM_LOGLEVEL_INFO
+    WebGL: QUANTUM_LOGLEVEL_INFO
+    Windows Store Apps: QUANTUM_LOGLEVEL_INFO
+    XboxOne: QUANTUM_LOGLEVEL_INFO
+    iPhone: QUANTUM_LOGLEVEL_INFO
+    tvOS: QUANTUM_LOGLEVEL_INFO
   additionalCompilerArguments: {}
   platformArchitecture: {}
   scriptingBackend:
@@ -820,7 +847,7 @@ PlayerSettings:
   m_RenderingPath: 1
   m_MobileRenderingPath: 1
   metroPackageName: eTapon
-  metroPackageVersion: 
+  metroPackageVersion: 1.0.0.0
   metroCertificatePath: 
   metroCertificatePassword: 
   metroCertificateSubject: 
@@ -828,7 +855,7 @@ PlayerSettings:
   metroCertificateNotAfter: 0000000000000000
   metroApplicationDescription: eTapon
   wsaImages: {}
-  metroTileShortName: 
+  metroTileShortName: eTapon
   metroTileShowName: 0
   metroMediumTileShowName: 0
   metroLargeTileShowName: 0
